@@ -1,4 +1,4 @@
-package com.n3.mvi.core
+package com.n3.lib.core
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope

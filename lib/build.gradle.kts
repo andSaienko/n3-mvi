@@ -4,13 +4,16 @@ plugins {
 }
 
 android {
-    namespace = "com.n3.mvi"
+    namespace = "com.n3.lib"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
         minSdk = 21
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        consumerProguardFiles("consumer-rules.pro")
     }
 
     buildTypes {
@@ -23,8 +26,8 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
-    kotlin {
-        jvmToolchain(11)
+    kotlinOptions {
+        jvmTarget = "11"
     }
 }
 

@@ -20,4 +20,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "n3.mvi"
-include(":app")
+include(":lib")
